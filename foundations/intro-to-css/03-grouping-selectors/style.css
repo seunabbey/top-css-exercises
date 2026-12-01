@@ -1,1 +1,27 @@
 /* Add CSS Styling */
+.black {
+  background-color: black;
+  color: white;
+  border-style: inset;
+}
+
+.yellow {
+  background-color: yellow;
+  color: black;
+  border-style: inset;
+}       
+
+body {
+    background-color: black;
+    text-align: center;
+}
+
+div {
+    background-color: white;
+    padding: 10px 5px;
+    display: inline-block;
+}
+
+.block {
+    font-size: 28px;
+}
